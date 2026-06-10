@@ -171,14 +171,14 @@ cd tetris
 
 ### Главное меню
 
-![Main](./assets/menu.png)
+<img width="1911" height="1077" alt="image" src="https://github.com/user-attachments/assets/7314dc94-f8a8-4ce1-ae33-13ccf53841b7" />
 
 ### Игровой процесс
 
-![Gameplay](./assets/gameplay.png)
+<img width="1896" height="904" alt="image" src="https://github.com/user-attachments/assets/7f56793c-cc79-47f6-9c2e-30251b7b7dd8" />
 
 ### Game Over
 
-![Game Over](./assets/gameover.png)
+<img width="1896" height="898" alt="image" src="https://github.com/user-attachments/assets/5b18a858-7633-4b0f-960d-62366df03491" />
 
 ---
