@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Tetris</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="game-card">
+      <div class="hero">
+        <div>
+          <h1>Neon Tetris</h1>
+        </div>
+        <button id="pauseBtn" class="pill">Pause</button>
+      </div>
+
+      <div class="layout">
+        <div class="board-wrap">
+          <canvas id="board" width="300" height="600"></canvas>
+          <div id="overlay" class="overlay hidden">
+            <h2 id="overlayTitle">Пауза</h2>
+            <p id="overlayText">Нажми P / Esc, чтобы продолжить</p>
+            <button id="restartBtn">Начать заново</button>
+          </div>
+        </div>
+
+        <aside class="sidebar">
+          <div class="panel next-panel">
+            <span>Следующая</span>
+            <canvas id="next" width="120" height="120"></canvas>
+          </div>
+
+          <div class="panel stats">
+            <div><span>Счёт</span><strong id="score">0</strong></div>
+            <div><span>Линии</span><strong id="lines">0</strong></div>
+            <div><span>Уровень</span><strong id="level">1</strong></div>
+          </div>
+
+          <div class="panel controls">
+            <h3>Управление</h3>
+            <p>← → движение</p>
+            <p>↓ быстрый сброс</p>
+            <p>↑ / X поворот</p>
+            <p>Space моментальный сброс</p>
+            <p>P / Esc пауза</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
